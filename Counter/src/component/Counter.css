@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Jersey 10";
+  background: #a1111105;
+}
+
+.counter-app {
+  width: min(90%, 400px);
+  padding: 2.5rem;
+  text-align: center;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.counter-app h1 {
+  margin: 0 0 2rem;
+  font-size: 2.5rem;
+}
+
+.count {
+  display: block;
+  margin-bottom: 2rem;
+  font-size: 10rem;
+  font-weight: 700;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+button {
+  min-width: 80px;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.increment {
+  background-color: #22c55e;
+  color: white;
+}
+
+.reset {
+  background-color: #ef4444;
+  color: white;
+}
+
+.decrement {
+  background-color: #eab308;
+  color: white;
+}
+
+.increment:hover {
+  background-color: #16a34a;
+}
+
+.reset:hover {
+  background-color: #dc2626;
+}
+
+.decrement:hover {
+  background-color: #ca8a04;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
